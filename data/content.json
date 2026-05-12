@@ -1,0 +1,142 @@
+{
+  "site": {
+    "nombre": "Centro Medico Santa Maria",
+    "slogan": "Salud integral con especialistas cerca de ti",
+    "logo": "uploads/logo-centro-santa-maria.png",
+    "telefono": "4838057 / 3007644749",
+    "correo": "centromedicosantamaria1@gmail.com",
+    "direccion": "Calle 42 A Sur # 90 D 04 - Dindalito, Bogota",
+    "horario": "Lunes a domingo 7:00 a.m. - 7:00 p.m."
+  },
+  "hero": {
+    "titulo": "Especialistas al servicio de tu salud",
+    "subtitulo": "Consultas, diagnostico y terapias en un solo lugar",
+    "imagen": "uploads/hero-centro-santa-maria.png",
+    "cta": {
+      "texto": "Agenda tu cita",
+      "link": "#contacto"
+    }
+  },
+  "nosotros": {
+    "resumen": "Prestamos servicios integrales con equipos de diagnostico de alta resolucion y talento humano amable.",
+    "mision": "Proteger la salud de nuestras familias con atencion segura, humanizada y basada en resultados.",
+    "vision": "Ser el centro medico preferido en el suroccidente de Bogota por calidad y oportunidad.",
+    "valores": [
+      "Compromiso con el paciente",
+      "Etica profesional",
+      "Calidad diagnostica",
+      "Calidez humana"
+    ]
+  },
+  "servicios": [
+    {
+      "nombre": "Cirugia vascular y general",
+      "descripcion": "Consulta vascular periferica, doppler venoso y arterial, escleroterapia y cirugia cardiovascular periferica con el Dr. Alberto Mayorga.",
+      "imagen": "uploads/servicio-cirugia.png",
+      "categoria": "Cirugia",
+      "destacado": true
+    },
+    {
+      "nombre": "Urologia oncologica",
+      "descripcion": "Dr. Wiliam Quiroga Matamoros, diagnostico y tratamientos especializados en urologia.",
+      "imagen": "uploads/servicio-diagnostico.png",
+      "categoria": "Urologia",
+      "destacado": true
+    },
+    {
+      "nombre": "Ecografias generales",
+      "descripcion": "Abdomen total, tiroides, tejidos blandos, renal y prostata con ecografo Sonoace X8.",
+      "imagen": "uploads/servicio-diagnostico.png",
+      "categoria": "Diagnostico",
+      "destacado": true
+    },
+    {
+      "nombre": "Ecografias ginecologicas",
+      "descripcion": "Seno, obstetrica, transvaginal, de detalle y translucencia nucal con ultrasonido a color 2D.",
+      "imagen": "uploads/servicio-ginecologia.jpeg",
+      "categoria": "Ginecologia"
+    },
+    {
+      "nombre": "Ginecologia y obstetricia",
+      "descripcion": "Planificacion familiar, control prenatal, citologia y ecografias especializadas.",
+      "imagen": "uploads/servicio-ginecologia.jpeg",
+      "categoria": "Ginecologia"
+    },
+    {
+      "nombre": "Holter de ritmo y MAPA",
+      "descripcion": "Monitoreo cardiaco ambulante con lectura de cardiologo y resultados en menos de 48 horas.",
+      "imagen": "uploads/servicio-holter.png",
+      "categoria": "Cardiologia"
+    },
+    {
+      "nombre": "Electrocardiograma",
+      "descripcion": "Estudio inmediato con resultados en 30 minutos, servicio disponible domingo a domingo.",
+      "imagen": "uploads/servicio-holter.png",
+      "categoria": "Cardiologia"
+    },
+    {
+      "nombre": "Psicologia",
+      "descripcion": "Terapia individual, de pareja y familiar para ansiedad, depresion y conflictos, con el Dr. Diosenen Cubides.",
+      "imagen": "uploads/servicio-psicologia.png",
+      "categoria": "Salud mental"
+    },
+    {
+      "nombre": "Laboratorio clinico",
+      "descripcion": "Examenes basicos y especializados, hormonas, pruebas de embarazo, covid-19 y brigadas empresariales.",
+      "imagen": "uploads/servicio-laboratorio.png",
+      "categoria": "Laboratorio"
+    },
+    {
+      "nombre": "Terapia respiratoria",
+      "descripcion": "Fisioterapia de torax, nebuloterapia, manejo de secreciones y destete de oxigeno.",
+      "imagen": "uploads/servicio-respiratorio.png",
+      "categoria": "Rehabilitacion"
+    },
+    {
+      "nombre": "Ozonoterapia",
+      "descripcion": "Apoyo en dolor cronico, circulacion y oxigenacion celular, coadyuvante en patologias cronicas.",
+      "imagen": "uploads/servicio-ozonoterapia.jpeg",
+      "categoria": "Terapias alternativas"
+    },
+    {
+      "nombre": "Odontologia y ortodoncia",
+      "descripcion": "Salud oral integral y correccion de la sonrisa para toda la familia.",
+      "imagen": "uploads/servicio-odontologia.jpeg",
+      "categoria": "Odontologia"
+    },
+    {
+      "nombre": "Servicios tercerizados",
+      "descripcion": "Cardiologia, ginecologia, neurologia, urologia, alergologia, otorrino, fisiatria, radiografia, resonancia y tomografia.",
+      "imagen": "uploads/servicio-fisioterapia.png",
+      "categoria": "Servicios aliados"
+    }
+  ],
+  "drogueria": {
+    "nombre": "Drogueria Santa Maria SAS",
+    "intro": "Medicamentos, insumos y asesoria farmaceutica para la comunidad de Las Brisas.",
+    "productos": [
+      {
+        "nombre": "Formulas magistrales",
+        "descripcion": "Preparacion bajo prescripcion y seguimiento profesional.",
+        "imagen": "uploads/banner-servicios-santa-maria.png"
+      },
+      {
+        "nombre": "Dispositivos medicos",
+        "descripcion": "Tensores, equipos de diagnostico y cuidado en casa.",
+        "imagen": "uploads/banner-servicios-santa-maria.png"
+      },
+      {
+        "nombre": "Domicilios cercanos",
+        "descripcion": "Entrega en barrios cercanos con asesoramiento telefonico.",
+        "imagen": "uploads/banner-servicios-santa-maria.png"
+      }
+    ]
+  },
+  "contacto": {
+    "telefono": "4838057 / 3007644749",
+    "correo": "centromedicosantamaria1@gmail.com",
+    "whatsapp": "+57 3007644749",
+    "direccion": "Calle 42 A Sur # 90 D 04 - Dindalito, Bogota",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Calle+42+A+Sur+%23+90+D+04+Bogota"
+  }
+}

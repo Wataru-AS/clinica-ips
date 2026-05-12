@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Acceso | Admin</title>
+    <link rel="stylesheet" href="/css/styles.css">
+  </head>
+  <body>
+    <div class="admin-wrap">
+      <h1>Administración</h1>
+      <p class="muted">Accede para gestionar contenidos.</p>
+      <form id="login-form" class="admin-card" style="max-width:420px">
+        <label>Usuario
+          <input name="username" placeholder="admin" required autofocus>
+        </label>
+        <label>Contraseña
+          <input type="password" name="password" placeholder="********" required>
+        </label>
+        <button class="btn" type="submit">Ingresar</button>
+      </form>
+      <p class="muted" style="margin-top:16px;font-size:0.85rem;">Credenciales por defecto: admin / cambiar123. Cámbialas con las variables <code>ADMIN_USER</code> y <code>ADMIN_PASSWORD</code>.</p>
+    </div>
+    <script src="/js/admin.js"></script>
+  </body>
+</html>

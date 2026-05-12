@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Panel | Admin</title>
+    <link rel="stylesheet" href="/css/styles.css">
+  </head>
+  <body>
+    <div class="admin-wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h1>Panel de administración</h1>
+        <button id="logout" class="btn secondary">Salir</button>
+      </div>
+      <p class="muted">Edita el JSON del contenido, sube imágenes y agrega productos de la droguería. Recarga el sitio público para ver los cambios.</p>
+
+      <div class="admin-grid">
+        <div class="admin-card">
+          <h3>Contenido del sitio (JSON)</h3>
+          <textarea id="content-editor" class="code" spellcheck="false"></textarea>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+            <button id="save-content" class="btn">Guardar</button>
+            <button id="upload-btn" class="btn secondary" type="button">Subir imagen</button>
+            <input id="upload-input" type="file" accept="image/*" style="display:none">
+          </div>
+          <p class="muted" style="margin-top:8px">Tip: al subir una imagen, copia la URL que retorna y pégala en el campo correspondiente del JSON (ej. <code>hero.imagen</code>, <code>site.logo</code>, <code>productos[n].imagen</code>).</p>
+        </div>
+        <div class="admin-card">
+          <h3>Agregar producto (Droguería)</h3>
+          <form id="add-product-form">
+            <label>Nombre
+              <input name="nombre" placeholder="Paracetamol 500mg">
+            </label>
+            <label>Descripción
+              <input name="descripcion" placeholder="Analgésico y antipirético">
+            </label>
+            <label>URL de imagen
+              <input name="imagen" placeholder="/uploads/mi-imagen.jpg">
+            </label>
+            <button class="btn" type="submit">Agregar al JSON</button>
+          </form>
+          <p class="muted" style="margin-top:8px">Luego de agregar, recuerda presionar “Guardar” en el panel izquierdo para persistir los cambios.</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="/js/admin.js"></script>
+  </body>
+</html>
